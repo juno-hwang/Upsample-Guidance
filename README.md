@@ -1,4 +1,4 @@
-# Upsample Guidance
+# Upsample Guidance: Scaling Diffusion Models without Retraining
 
 Upsample Guidance (UG) uses a pretrained pixel-space diffusion model to generate above its training resolution. Sampling starts from high-resolution Gaussian noise. At each step, the same denoiser also sees a block-averaged version of the current image at a noise level matched to the smaller grid. UG uses that prediction to correct the coarse structure while the high-resolution prediction supplies the detail.
 
