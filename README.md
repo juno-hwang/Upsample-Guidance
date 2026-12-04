@@ -2,9 +2,9 @@
 
 Upsample Guidance (UG) uses a pretrained pixel-space diffusion model to generate above its training resolution. Sampling starts from high-resolution Gaussian noise. At each step, the same denoiser also sees a block-averaged version of the current image at a noise level matched to the smaller grid. UG uses that prediction to correct the coarse structure while the high-resolution prediction supplies the detail.
 
-![Pixel-space DDPM comparisons. CelebA-HQ and four CIFAR-10 examples are shown at native resolution, at twice the resolution without UG, and at twice the resolution with UG.](assets/pixel-space.png)
+![Selected native, unguided and UG samples from four pixel-space models. Each subject stays in the same grid position across conditions.](assets/pixel-space.png)
 
-The CelebA-HQ row comes from the runnable example below (seed 0). The CIFAR-10 truck, ship, horse and airplane come from Fig. 7. Their positions are fixed across columns. The high-resolution runs share initial noise, and the native sample uses its normalized block average.
+These 22 examples were selected for visible changes in coarse structure. Compare the same grid position across each row: a truck cab on CIFAR-10, the head of a lion on EDM2, or a fire engine on DeCo-XL. The first CelebA-HQ face is the seed-0 example below. The other faces come from the archived guidance sweep, and the CIFAR-10 and ImageNet examples come from Figs. 7 and 8.
 
 ## Run the CelebA-HQ example
 
@@ -30,8 +30,8 @@ For 2× sampling, start with guidance active at every step (η = 1). In pixel sp
 
 ## Latent-space example
 
-DreamShaper uses a nonlinear VAE. For the paper’s 640×640 to 1280×1280 examples, guidance was active for the first 60% of steps (θ = 1, η = 0.6). Each column below uses one prompt from Fig. A1: a hedgehog holding a calculator, an android reading a book, or a castle with a rainbow.
+DreamShaper uses a nonlinear VAE. We applied UG during the first 60% of denoising steps (θ = 1, η = 0.6). The ten prompt pairs below were selected for visible differences in subject count or composition. Batman and an astronaut riding a horse on the Moon open the upper and lower groups, respectively. Both were generated for this gallery. The other eight pairs come from Figs. A1 and 7.
 
-![DreamShaper generates the same three prompts at 1280×1280 without UG in the top row and with early-step UG in the bottom row.](assets/dreamshaper.jpg)
+![Ten selected DreamShaper prompt pairs, with No UG above UG in each group. The first column features Batman in the upper group and a lunar horseback rider in the lower group.](assets/dreamshaper.jpg)
 
-[Run the optional SD1.5 example](docs/latent.md)
+[Gallery prompts and seeds](docs/latent.md#dreamshaper-gallery) · [Run the optional SD1.5 example](docs/latent.md)
