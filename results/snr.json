@@ -1,0 +1,455 @@
+{
+  "seed": 20261006,
+  "finished_utc": "2026-10-06T07:04:40.056711+00:00",
+  "normalization": "RGB / 127.5 - 1; PIL ImageOps.fit 256x256 Lanczos",
+  "signal_definition": "uncentered mean-square intensity",
+  "noise_definition": "independent standard normal RGB; population variance",
+  "operator": "nonoverlapping block average, no padding, integer scale",
+  "interpretation": "Tests pixel-space assumptions only; not proof for VAE latent space.",
+  "summaries": [
+    {
+      "domain": "CelebA local 256 collection",
+      "scale": 2,
+      "n": 1000,
+      "signal_power_retention": {
+        "mean": 0.9877802810928683,
+        "std": 0.006889948286793313,
+        "bootstrap95": [
+          0.9873634489756075,
+          0.9881874805092714
+        ]
+      },
+      "noise_std_ratio": {
+        "mean": 0.49995530931547294,
+        "std": 0.0013706805674402016,
+        "bootstrap95": [
+          0.4998709180027158,
+          0.5000377088304296
+        ]
+      },
+      "snr_gain": {
+        "mean": 3.951919161460504,
+        "std": 0.03535830068089078,
+        "bootstrap95": [
+          3.9496143223495586,
+          3.9541761673666667
+        ]
+      },
+      "snr_gain_relative_to_claim": {
+        "mean": 0.987979790365126,
+        "std": 0.008839575170222694,
+        "bootstrap95": [
+          0.9874275676780373,
+          0.9885267618100116
+        ]
+      }
+    },
+    {
+      "domain": "CelebA local 256 collection",
+      "scale": 4,
+      "n": 1000,
+      "signal_power_retention": {
+        "mean": 0.9675251647681608,
+        "std": 0.015224465072060484,
+        "bootstrap95": [
+          0.9665384301139532,
+          0.9684801014548624
+        ]
+      },
+      "noise_std_ratio": {
+        "mean": 0.24991015293007973,
+        "std": 0.00152006444984178,
+        "bootstrap95": [
+          0.24981298879369399,
+          0.25000533422186344
+        ]
+      },
+      "snr_gain": {
+        "mean": 15.493268560037501,
+        "std": 0.3086983282798184,
+        "bootstrap95": [
+          15.474294315000746,
+          15.512611521469811
+        ]
+      },
+      "snr_gain_relative_to_claim": {
+        "mean": 0.9683292850023438,
+        "std": 0.01929364551748865,
+        "bootstrap95": [
+          0.9671441334910156,
+          0.9695177859730245
+        ]
+      }
+    },
+    {
+      "domain": "CelebA local 256 collection",
+      "scale": 8,
+      "n": 1000,
+      "signal_power_retention": {
+        "mean": 0.9318022325083202,
+        "std": 0.027798344338731774,
+        "bootstrap95": [
+          0.9300906960207281,
+          0.9335026814193691
+        ]
+      },
+      "noise_std_ratio": {
+        "mean": 0.1248818882027228,
+        "std": 0.001545117734501656,
+        "bootstrap95": [
+          0.12478618008687484,
+          0.1249759146109003
+        ]
+      },
+      "snr_gain": {
+        "mean": 59.77792560595164,
+        "std": 2.376410094441544,
+        "bootstrap95": [
+          59.63197473247604,
+          59.92364011420513
+        ]
+      },
+      "snr_gain_relative_to_claim": {
+        "mean": 0.9340300875929943,
+        "std": 0.03713140772564912,
+        "bootstrap95": [
+          0.9318061996126428,
+          0.9363340552619307
+        ]
+      }
+    },
+    {
+      "domain": "ImageNet-1k validation",
+      "scale": 2,
+      "n": 1000,
+      "signal_power_retention": {
+        "mean": 0.9594978161824267,
+        "std": 0.03402790149256347,
+        "bootstrap95": [
+          0.9574191749487757,
+          0.9615572671926694
+        ]
+      },
+      "noise_std_ratio": {
+        "mean": 0.49996677918200816,
+        "std": 0.001391417746476605,
+        "bootstrap95": [
+          0.49988137773123564,
+          0.50005211820742
+        ]
+      },
+      "snr_gain": {
+        "mean": 3.8385617351347965,
+        "std": 0.1370568509733261,
+        "bootstrap95": [
+          3.8298312502476124,
+          3.8465761044521285
+        ]
+      },
+      "snr_gain_relative_to_claim": {
+        "mean": 0.9596404337836991,
+        "std": 0.034264212743331524,
+        "bootstrap95": [
+          0.9575383278199943,
+          0.9618702593007502
+        ]
+      }
+    },
+    {
+      "domain": "ImageNet-1k validation",
+      "scale": 4,
+      "n": 1000,
+      "signal_power_retention": {
+        "mean": 0.9122775328062424,
+        "std": 0.06426790973669265,
+        "bootstrap95": [
+          0.9082919589058259,
+          0.9161247842797612
+        ]
+      },
+      "noise_std_ratio": {
+        "mean": 0.24997192821140432,
+        "std": 0.0015302072889058372,
+        "bootstrap95": [
+          0.24987536472242639,
+          0.2500638396930697
+        ]
+      },
+      "snr_gain": {
+        "mean": 14.601301772248208,
+        "std": 1.0432849794023273,
+        "bootstrap95": [
+          14.536939342464807,
+          14.667788881512713
+        ]
+      },
+      "snr_gain_relative_to_claim": {
+        "mean": 0.912581360765513,
+        "std": 0.06520531121264546,
+        "bootstrap95": [
+          0.9085243253577651,
+          0.9165237927323296
+        ]
+      }
+    },
+    {
+      "domain": "ImageNet-1k validation",
+      "scale": 8,
+      "n": 1000,
+      "signal_power_retention": {
+        "mean": 0.8542243689263319,
+        "std": 0.091762683151994,
+        "bootstrap95": [
+          0.8482766172027427,
+          0.8599707357615242
+        ]
+      },
+      "noise_std_ratio": {
+        "mean": 0.12493016411298237,
+        "std": 0.0015886702746261562,
+        "bootstrap95": [
+          0.12483310241494405,
+          0.12502628525694787
+        ]
+      },
+      "snr_gain": {
+        "mean": 54.75106461480501,
+        "std": 5.991122966996614,
+        "bootstrap95": [
+          54.36567488834051,
+          55.11736808616895
+        ]
+      },
+      "snr_gain_relative_to_claim": {
+        "mean": 0.8554853846063283,
+        "std": 0.0936112963593221,
+        "bootstrap95": [
+          0.8502308593557807,
+          0.8611599396570532
+        ]
+      }
+    },
+    {
+      "domain": "synthetic checkerboard control",
+      "scale": 2,
+      "n": 64,
+      "signal_power_retention": {
+        "mean": 0.0,
+        "std": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "noise_std_ratio": {
+        "mean": 0.5001992100536905,
+        "std": 0.0013725231229499283,
+        "bootstrap95": [
+          0.49988984952261034,
+          0.5005244722040807
+        ]
+      },
+      "snr_gain": {
+        "mean": 0.0,
+        "std": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "snr_gain_relative_to_claim": {
+        "mean": 0.0,
+        "std": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "domain": "synthetic checkerboard control",
+      "scale": 4,
+      "n": 64,
+      "signal_power_retention": {
+        "mean": 0.0,
+        "std": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "noise_std_ratio": {
+        "mean": 0.2502857964249664,
+        "std": 0.0013504622732608458,
+        "bootstrap95": [
+          0.24996244679541568,
+          0.25060408511072774
+        ]
+      },
+      "snr_gain": {
+        "mean": 0.0,
+        "std": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "snr_gain_relative_to_claim": {
+        "mean": 0.0,
+        "std": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "domain": "synthetic checkerboard control",
+      "scale": 8,
+      "n": 64,
+      "signal_power_retention": {
+        "mean": 0.0,
+        "std": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "noise_std_ratio": {
+        "mean": 0.12492580418533836,
+        "std": 0.0016231572228639283,
+        "bootstrap95": [
+          0.12453542652680905,
+          0.1253042803181589
+        ]
+      },
+      "snr_gain": {
+        "mean": 0.0,
+        "std": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "snr_gain_relative_to_claim": {
+        "mean": 0.0,
+        "std": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "domain": "synthetic constant control",
+      "scale": 2,
+      "n": 64,
+      "signal_power_retention": {
+        "mean": 1.0,
+        "std": 0.0,
+        "bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "noise_std_ratio": {
+        "mean": 0.49990884577199385,
+        "std": 0.001294196139228509,
+        "bootstrap95": [
+          0.4996016001735709,
+          0.5002144067630653
+        ]
+      },
+      "snr_gain": {
+        "mean": 4.001538042491956,
+        "std": 0.020712032250578622,
+        "bootstrap95": [
+          3.996460692400112,
+          4.006513645709202
+        ]
+      },
+      "snr_gain_relative_to_claim": {
+        "mean": 1.000384510622989,
+        "std": 0.0051780080626446555,
+        "bootstrap95": [
+          0.9990975691162577,
+          1.0017031437358395
+        ]
+      }
+    },
+    {
+      "domain": "synthetic constant control",
+      "scale": 4,
+      "n": 64,
+      "signal_power_retention": {
+        "mean": 1.0,
+        "std": 0.0,
+        "bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "noise_std_ratio": {
+        "mean": 0.2498838306654614,
+        "std": 0.001509980987361889,
+        "bootstrap95": [
+          0.2495102676391252,
+          0.25026012832044403
+        ]
+      },
+      "snr_gain": {
+        "mean": 16.016608665399765,
+        "std": 0.19377275460407112,
+        "bootstrap95": [
+          15.968627297933374,
+          16.0633703571271
+        ]
+      },
+      "snr_gain_relative_to_claim": {
+        "mean": 1.0010380415874853,
+        "std": 0.012110797162754445,
+        "bootstrap95": [
+          0.9982487747559201,
+          1.0039525769262694
+        ]
+      }
+    },
+    {
+      "domain": "synthetic constant control",
+      "scale": 8,
+      "n": 64,
+      "signal_power_retention": {
+        "mean": 1.0,
+        "std": 0.0,
+        "bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "noise_std_ratio": {
+        "mean": 0.12487311074504125,
+        "std": 0.0015336772031846573,
+        "bootstrap95": [
+          0.12450450184541748,
+          0.125255789144264
+        ]
+      },
+      "snr_gain": {
+        "mean": 64.15848310084863,
+        "std": 1.5622618909881139,
+        "bootstrap95": [
+          63.78150018140247,
+          64.53071131213362
+        ]
+      },
+      "snr_gain_relative_to_claim": {
+        "mean": 1.0024762984507598,
+        "std": 0.02441034204668928,
+        "bootstrap95": [
+          0.9968157932253071,
+          1.008119421326344
+        ]
+      }
+    }
+  ]
+}

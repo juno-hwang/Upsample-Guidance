@@ -1,0 +1,60 @@
+{
+  "celeba_hq": {
+    "model": "google/ddpm-ema-celebahq-256",
+    "revision": "4cb6117472e6e4f45c5afe606b101858c27c3802",
+    "diffusion_pytorch_model.bin": "3ec1b462abd49605d4f7cddfe453626e9aea1edc8c2449450a1c054efb863abf"
+  },
+  "deco": {
+    "model": "zehongma/DeCo",
+    "checkpoint_sha256": {
+      "imagenet256_epoch800.ckpt": "fecfc0f45e1e62a229270972f2176e1d259604962d9f127794233e3a55393842",
+      "imagenet256_epoch320.ckpt": "d987ec01f45e9e8b943f5387a15eab20ed9e34d841fd7c80ad73cecfb232b971",
+      "imagenet512_epoch340.ckpt": "62150d6fd48aa61f9d65f8ee5d4ffff99492a0a11379c5ab145ed505053b6890"
+    },
+    "revision": "e8eec86604cee226c28fbf365d38f3e36bd77ee6"
+  },
+  "deco_fid_reference": {
+    "url": "https://nvlabs-fi-cdn.nvidia.com/edm2/dataset-refs/img512.pkl",
+    "sha256": "8f84ee41a03d26a365bf13f55549288f239cece68b7a51a5efa9e14f6025bc16"
+  },
+  "realesrgan": {
+    "name": "RealESRGAN_x2plus.pth",
+    "url": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.1/RealESRGAN_x2plus.pth",
+    "bytes": 67061725,
+    "sha256": "49fafd45f8fd7aa8d31ab2a22d14d91b536c34494a5cfe31eb5d89c2fa266abb"
+  },
+  "hidiffusion": {
+    "repository": "https://github.com/megvii-research/HiDiffusion",
+    "commit": "e9ec39a58805c3c44c650e2e745c0aa600824f0e",
+    "T1_ratio": 0.4,
+    "apply_raunet": true,
+    "apply_window_attn": true
+  },
+  "sd15": {
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "checkpoint_sha256": {
+      "text_encoder/model.fp16.safetensors": "77795e2023adcf39bc29a884661950380bd093cf0750a966d473d1718dc9ef4e",
+      "unet/diffusion_pytorch_model.fp16.safetensors": "c83908253f9a64d08c25fc90874c9c8aef9a329ce1ca5fb909d73b0c83d1ea21",
+      "vae/diffusion_pytorch_model.fp16.safetensors": "4fbcf0ebe55a0984f5a5e00d8c4521d52359af7229bb4d81890039d2aa16dd7c"
+    }
+  },
+  "sdxl": {
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+    "checkpoint_sha256": {
+      "text_encoder/model.fp16.safetensors": "660c6f5b1abae9dc498ac2d21e1347d2abdb0cf6c0c0c8576cd796491d9a6cdd",
+      "text_encoder_2/model.fp16.safetensors": "ec310df2af79c318e24d20511b601a591ca8cd4f1fce1d8dff822a356bcdb1f4",
+      "unet/diffusion_pytorch_model.fp16.safetensors": "83e012a805b84c7ca28e5646747c90a243c65c8ba4f070e2d7ddc9d74661e139",
+      "vae/diffusion_pytorch_model.fp16.safetensors": "bcb60880a46b63dea58e9bc591abe15f8350bde47b405f9c38f4be70c6161e68",
+      "vae_1_0/diffusion_pytorch_model.fp16.safetensors": "eb6516ab7e1104d5d1a174a4d65c57835ae38061531d0a2192103aecfb790cc1"
+    }
+  },
+  "clip": {
+    "model": "openai/clip-vit-large-patch14",
+    "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+    "checkpoint_sha256": {
+      "model.safetensors": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb"
+    }
+  }
+}

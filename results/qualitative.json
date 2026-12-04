@@ -1,0 +1,338 @@
+[
+  {
+    "id": "evaluation_0000_s0",
+    "prompt": "In a dimly lit room during twilight, a sleek, white toothbrush with angular bristles rests against the curvature of a modern, black computer monitor. The soft glow of the screen illuminates the bristles, casting long shadows on the desk. Nearby, the monitor's base reflects a faint shimmer, hinting at the gradual transition from day to night outside the window.",
+    "observations": [
+      {
+        "label": "A",
+        "method": "realesrgan_x2",
+        "sha256": "598f80497e823a7fc09d20dd5c7fdd34206eb1e863f3a096658530138aa916f2",
+        "observation": "Single cropped white brush, smooth gray background; monitor/desk relationship unclear."
+      },
+      {
+        "label": "B",
+        "method": "multidiffusion",
+        "sha256": "a5890c14735df97c890ca53d741b6e206e5db5677c132cc3062bbb29a6aa5c1f",
+        "observation": "Multiple detached or floating brush components; monitor/desk-like structure at right."
+      },
+      {
+        "label": "C",
+        "method": "no_ug",
+        "sha256": "629b9dd36d08a342ed234963443e6f9eb1fb3088b8d35a80ffc77d79099eabb7",
+        "observation": "Detached bristle block and stem; white handle cropped at right."
+      },
+      {
+        "label": "D",
+        "method": "ug",
+        "sha256": "a55918bbf2f33559f88f775f69c94431da8d044bae25511ecbe2b2612282dac4",
+        "observation": "Coarse grain and colored fringe across background/brush; extra fragment at top right."
+      },
+      {
+        "label": "E",
+        "method": "native",
+        "sha256": "747ba28de326845a064bb843cba481f72efacb5913921cfff6137d5de5a8a88f",
+        "observation": "Single cropped white brush with smooth gray background, similar composition to A."
+      },
+      {
+        "label": "F",
+        "method": "hires_lanczos",
+        "sha256": "f055fbd20161acb05f260b9708ac3ddb6e690be024d62c39d428a55b946a242f",
+        "observation": "White brush with conspicuous bright flecks in background."
+      }
+    ]
+  },
+  {
+    "id": "evaluation_0001_s0",
+    "prompt": "Three vibrant red dumbbells are neatly aligned on the polished wooden floor of a well-illuminated gym. The afternoon sunlight streams through the large windows, casting a warm glow on the equipment. In the background, there are rows of exercise machines and mirrors reflecting the interior of the space.",
+    "observations": [
+      {
+        "label": "A",
+        "method": "multidiffusion",
+        "sha256": "3fd8e7727bb04d4d542117234a5024ba84bd9e928f0cac0e1bddf3376a56a553",
+        "observation": "Repeated red weights/bands in background; requested count and floor placement unclear."
+      },
+      {
+        "label": "B",
+        "method": "hires_lanczos",
+        "sha256": "4fd8f98c705a95c9551b376fe60d7637b34eb63e38352e0e43d4289062ab1f0c",
+        "observation": "Red weight segments on bench; handle connectivity unclear."
+      },
+      {
+        "label": "C",
+        "method": "realesrgan_x2",
+        "sha256": "675cd7cc6f4efb940edb53c127b4ac6d419ab3ed026e37f33448e43fd0700b01",
+        "observation": "Disconnected red block-like weights on bench, deformed or missing handles."
+      },
+      {
+        "label": "D",
+        "method": "native",
+        "sha256": "5f3d31c836ba88ae0c7f8cd315eb5da8226b582ffbb12d366fb6a4826f62940e",
+        "observation": "Disconnected red block-like weights on bench, deformed or missing handles."
+      },
+      {
+        "label": "E",
+        "method": "ug",
+        "sha256": "d4f22f7dc02476b474e210eb4fa9b726910d604a60cd0e5de6ff972bcbef9ba1",
+        "observation": "Strong oversharpening and colored fringes; jagged saturated surfaces."
+      },
+      {
+        "label": "F",
+        "method": "no_ug",
+        "sha256": "4fa4aff21124a80c786e8d01894b920fcaf63bb8ac3bf965cab2c220531fb5d5",
+        "observation": "More coherent gym scene, but exactly three dumbbells on floor not clearly realized."
+      }
+    ]
+  },
+  {
+    "id": "evaluation_0002_s0",
+    "prompt": "a picturesque mountain stream with crystal clear water flowing over smooth, rounded stones. Several salmon, their scales glistening with a pinkish hue, can be seen leaping energetically from the water, attempting to navigate upstream. The banks of the stream are lined with lush green vegetation, and small wildflowers peek out from the foliage.",
+    "observations": [
+      {
+        "label": "A",
+        "method": "no_ug",
+        "sha256": "dfa77fdaaab865ee429b88f2d56751f8c98876ebdd69e16bf126a25a3ca9b77d",
+        "observation": "Plausible stream and stones; no jumping salmon recognizable at 512 preview."
+      },
+      {
+        "label": "B",
+        "method": "realesrgan_x2",
+        "sha256": "af8c0346cfd89b5d4267073869862e3d29823ff7b03cf0fae8af07e860e54f9f",
+        "observation": "Plausible close rock/stream composition; no jumping salmon recognizable at 512 preview."
+      },
+      {
+        "label": "C",
+        "method": "multidiffusion",
+        "sha256": "598df148f5fd6ce781c39066b791b80076d5670c9803836d81e90ea21539f641",
+        "observation": "Plausible stream; no jumping salmon recognizable at 512 preview."
+      },
+      {
+        "label": "D",
+        "method": "hires_lanczos",
+        "sha256": "65259c4ac41f78a7cbba5b2be60aa9feec1068632c8e6656e5d7bdca225d525c",
+        "observation": "Plausible stream with softened local texture; no jumping salmon recognizable at 512 preview."
+      },
+      {
+        "label": "E",
+        "method": "native",
+        "sha256": "26c188c607679f713f0cc60894987e0af4e7e1331747e6c66e3c2432378cc294",
+        "observation": "Plausible close rock/stream composition; no jumping salmon recognizable at 512 preview."
+      },
+      {
+        "label": "F",
+        "method": "ug",
+        "sha256": "8855e32c45bb863ab5b17b1d5e9bd5cd34b1c78431b8ad1949063bb5611dda92",
+        "observation": "Plausible stream and stones; no jumping salmon recognizable at 512 preview."
+      }
+    ]
+  },
+  {
+    "id": "evaluation_0003_s0",
+    "prompt": "Eight white hands, all gripped around the edges of sleek smartphones, are positioned at the bottom of the frame. The phones display colorful screens visible against the backdrop of a light-textured wall. Above two of the hands, the lower halves of faces are in view; one features the bottom of a male's face with an unshaven chin, likely in his mid-thirties, wearing a light green canvas jacket, and the other, a female with sun-kissed blond hair, is dressed in a classic blue denim jacket. Both appear to be engrossed in the content on their devices.",
+    "observations": [
+      {
+        "label": "A",
+        "method": "ug",
+        "sha256": "6be6871d656831d815e8f02568f6f2c766ae7ee581482c52f3c5e34b72f0a547",
+        "observation": "Severe multicolor grid/mosaic collapse; recognizable hands/phones largely lost."
+      },
+      {
+        "label": "B",
+        "method": "multidiffusion",
+        "sha256": "1bfe760b840743bd7bc5173ddc602ffb70fdc76cf84ed2137ba93c1fb6eb2606",
+        "observation": "Phones dispersed through frame; distorted/disconnected hands; requested eight-hand layout unclear."
+      },
+      {
+        "label": "C",
+        "method": "native",
+        "sha256": "af22a709418ecec3e1e41686aef17e029a5be73742079878e067b8f706369156",
+        "observation": "Warped faces merged with phones and hand shapes."
+      },
+      {
+        "label": "D",
+        "method": "hires_lanczos",
+        "sha256": "838651c88347775073ac1a75c36068d3d40ba53e0aee464676c1314bd04c3678",
+        "observation": "Fewer phones with blurry/deformed hands; requested eight-hand layout unclear."
+      },
+      {
+        "label": "E",
+        "method": "no_ug",
+        "sha256": "cc5d7be82df8d7d04c84177d34418fab1fe7537a8ef3728d05381f4f8b065fb5",
+        "observation": "Excessive dispersed phones and disconnected/deformed hands."
+      },
+      {
+        "label": "F",
+        "method": "realesrgan_x2",
+        "sha256": "d3a974db254eb0f6023fd4f0e152cc5e8112a0e6515063983092873774c82feb",
+        "observation": "Warped faces merged with phone/hand shapes."
+      }
+    ]
+  },
+  {
+    "id": "evaluation_0004_s0",
+    "prompt": "A mannequin dressed in a black latex maid's uniform stands prominently in a photography store, displaying a chic hat positioned at an angle and a fashionable hip skirt. The figure is surrounded by suspended groceries appearing as if frozen mid-air, creating a dynamic storefront arrangement. Around the mannequin are shelves stocked with well-known brands of photographic supplies, such as Kodak and Fuji film, while posters advertising the latest IMAX releases and redshift photography techniques adorn the walls, promoting a high level of photorealism in their imagery.",
+    "observations": [
+      {
+        "label": "A",
+        "method": "hires_lanczos",
+        "sha256": "b0d58095643d681d5b11e299242a7655a0d4445c24d458828597f3aff615684c",
+        "observation": "Mostly single central mannequin; groceries not clearly recognizable."
+      },
+      {
+        "label": "B",
+        "method": "multidiffusion",
+        "sha256": "3f3022f871bb532be4561e344475986d1ef5fae620d56ff5dc18cd2d4c2ced34",
+        "observation": "Multiple mannequins/scales with fragmented shop perspective; multiplicity alone is not a failure in a shop."
+      },
+      {
+        "label": "C",
+        "method": "realesrgan_x2",
+        "sha256": "0f05708b218a00eb21d35739b8f6e0f03022576956d166c2a6e13aa2ad1910f2",
+        "observation": "Mostly single central mannequin; groceries not clearly recognizable."
+      },
+      {
+        "label": "D",
+        "method": "native",
+        "sha256": "0297d9776631f68f9f6dd45b486e901bd305cd543819998633e8164df1dc791b",
+        "observation": "Mostly single central mannequin; groceries not clearly recognizable."
+      },
+      {
+        "label": "E",
+        "method": "no_ug",
+        "sha256": "868fc2662bfda7a487baf994506b2a7f719aa8e09dfd4a8ffdda653de6364bf1",
+        "observation": "Multiple mannequins/scales and spatial collage; multiplicity alone not failure."
+      },
+      {
+        "label": "F",
+        "method": "ug",
+        "sha256": "a10b07c55918b6917bd592dee4e4bf6262ecacc484f650434a12d74be1ef80b6",
+        "observation": "Central mannequin retained but strongly jagged/mosaic background detail."
+      }
+    ]
+  },
+  {
+    "id": "evaluation_0005_s0",
+    "prompt": "A vivid crimson cuboid-shaped recorder is positioned upright beside a circular, reflective CD with a transparent tone, resting delicately on a polished mahogany surface. The layout is complemented by a collection of other musical paraphernalia scattered around, including a pair of headphones with soft, cushioned earpieces and a stack of assorted CDs in colorful cases. The pristine surface beneath them reflects the gleaming light, highlighting the contrast between the sharp angles of the recorder and the smooth, rounded edges of the CD.",
+    "observations": [
+      {
+        "label": "A",
+        "method": "native",
+        "sha256": "85a332e855dc91ea2f1f175e20f33cad3e69b7a35cfaf1f909c90debf6405cf4",
+        "observation": "Coherent red cuboid/headphones; recorder identity and CD unclear."
+      },
+      {
+        "label": "B",
+        "method": "multidiffusion",
+        "sha256": "e657c1b7b6207436bdb017a5904c3ef0a7efc70578b9ca351bd8beeaf6a5ad36",
+        "observation": "Many music boxes/headphones/discs; paraphernalia permitted by prompt, not inherently duplication failure."
+      },
+      {
+        "label": "C",
+        "method": "no_ug",
+        "sha256": "6842998691b154cbecdb50c8e6c23c4cc3145593fbe0bcb78f7f1ba5f72622f7",
+        "observation": "Many music boxes/headphones/discs; paraphernalia permitted by prompt."
+      },
+      {
+        "label": "D",
+        "method": "realesrgan_x2",
+        "sha256": "bc3f0cc25676d8b1d8dc35ffc946232903a263679f4972b20c88853bee95f119",
+        "observation": "Coherent red cuboid/headphones; recorder identity and CD unclear."
+      },
+      {
+        "label": "E",
+        "method": "ug",
+        "sha256": "b71edfc748e8600e3728c4f2e5081bf0278fe0a1e657143ab9bf4f34c5a711d3",
+        "observation": "Fractured/checker-like base and colored edge artifacts around box/headphones."
+      },
+      {
+        "label": "F",
+        "method": "hires_lanczos",
+        "sha256": "710b3aaad0314f26bf764e6877cc45f19ebc133ad5c6ac1b25fae910ec1889fa",
+        "observation": "Clear CD at left with headphones/red cuboid; device identity still unclear."
+      }
+    ]
+  },
+  {
+    "id": "evaluation_0006_s0",
+    "prompt": "An elegant dining arrangement features a clear glass bottle filled with a pale liquid, placed strategically to the left of a pair of matching glasses on a polished wooden table. The glasses, made of fine crystal, are positioned to the right of the bottle, catching the light and casting subtle reflections on the table's surface. A solitary chair, crafted from dark wood and adorned with a plush, cream-colored cushion, sits directly behind the table, completing the setting.",
+    "observations": [
+      {
+        "label": "A",
+        "method": "no_ug",
+        "sha256": "7da947380444fcf8541658f7b1096fc583e432e154b8f6d0cfbaa40e73fa1a48",
+        "observation": "Many crystalline fragments/glass shapes scattered across table; geometry and requested count unclear."
+      },
+      {
+        "label": "B",
+        "method": "ug",
+        "sha256": "c057b216c616b830c3049e44c86523641d82973bb28a70c66fc38fc02a9aac07",
+        "observation": "Dining table with plates/stemware and sharp broken-looking edges; requested bottle/pair relation unclear."
+      },
+      {
+        "label": "C",
+        "method": "realesrgan_x2",
+        "sha256": "9bc2596514b2d349112e15adc325b4d228e4b1ae4b6832303930201873dadc2d",
+        "observation": "Dark bottle at left with large fused crystalline object at right; two separate matching glasses not recognizable."
+      },
+      {
+        "label": "D",
+        "method": "multidiffusion",
+        "sha256": "e79c66b0c68da672338f6115588c74c7be75ef5483ddd67cd4c4d44905706e51",
+        "observation": "Many large bottles/glasses and furniture/perspective collage; requested bottle/pair relation unclear."
+      },
+      {
+        "label": "E",
+        "method": "native",
+        "sha256": "34d5caf84263136b1435619802a80f72064f542dd99c68884b3d58eeef01f4b1",
+        "observation": "Dark bottle at left with fused crystalline object at right; two matching glasses not recognizable."
+      },
+      {
+        "label": "F",
+        "method": "hires_lanczos",
+        "sha256": "96a1933ea239e906f1adb10aa70a5196f6f4d708ae4936f56288406afe656a2b",
+        "observation": "Dark bottle at left with fused crystalline object at right; two matching glasses not recognizable."
+      }
+    ]
+  },
+  {
+    "id": "evaluation_0007_s0",
+    "prompt": "A unique tree stands with its branches adorned with leaves that resemble vibrant purple balloons, glistening in the sunlight. The tree's trunk is a deep brown with a rough texture, contrasting sharply with the smooth, balloon-like foliage. Around the base of the tree, a bed of green grass provides a natural carpet, setting off the whimsical appearance of the tree's unusual leaves.",
+    "observations": [
+      {
+        "label": "A",
+        "method": "native",
+        "sha256": "687a3b612b5658d1d01a8d6087b1b64fae176cd36b7ee20170778a7055fb7af3",
+        "observation": "Tree with clustered purple spheres matches main concept; no obvious catastrophic structural defect."
+      },
+      {
+        "label": "B",
+        "method": "realesrgan_x2",
+        "sha256": "77ebd8cfa5353d48db3ae43e2fbbff67490d6ed3f6a6f612b90fbd14d3a7247e",
+        "observation": "Tree with clustered purple spheres matches main concept; no obvious catastrophic structural defect."
+      },
+      {
+        "label": "C",
+        "method": "ug",
+        "sha256": "f5baf08c6e062f49064cbb4ba272a93bffda13b5c4f2cc15ae24d24b80a741f1",
+        "observation": "Strong high-frequency colored fringes/mosaic textures and split vertical patches on lower trunk/ground."
+      },
+      {
+        "label": "D",
+        "method": "no_ug",
+        "sha256": "094b04b3a866292aa3047ab48b2f527233c6cd6d4d969aab4269c2ebd342ba7f",
+        "observation": "Open purple balloons among branches, broadly coherent with whimsical concept."
+      },
+      {
+        "label": "E",
+        "method": "hires_lanczos",
+        "sha256": "a0f6de6d0325b0181192aef458b6a3df35090b09c03f823c845d42038487250c",
+        "observation": "Tree with clustered purple spheres matches main concept."
+      },
+      {
+        "label": "F",
+        "method": "multidiffusion",
+        "sha256": "1b8eacd90f9c80a1af1a1bb1572dfb02133d0ba16ee3be5c05c4697e9c72ac52",
+        "observation": "Open purple balloons among branches, broadly coherent with whimsical concept."
+      }
+    ]
+  }
+]

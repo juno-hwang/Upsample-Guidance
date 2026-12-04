@@ -1,0 +1,8 @@
+__pycache__/
+outputs/
+.venv/
+examples/cache/
+examples/DeCo/
+examples/edm2/
+*.pyc
+examples/outputs/

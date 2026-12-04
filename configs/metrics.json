@@ -1,0 +1,17 @@
+{
+  "schema_version": 2,
+  "model": "openai/clip-vit-large-patch14",
+  "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+  "score": "raw L2-normalized image/text embedding cosine",
+  "text_max_length": 77,
+  "image_preprocessing": "CLIPProcessor official resize/crop/normalization",
+  "consistency": "high image PIL Lanczos downsample to corresponding native output; RGB [0,1]",
+  "ssim": "Gaussian sigma1.5, truncate3.5, population covariance, crop5, C1=.01^2 C2=.03^2",
+  "aesthetic": {
+    "repository": "https://github.com/christophschuhmann/improved-aesthetic-predictor",
+    "revision": "6934dd81792f086e613a121dbce43082cb8be85e",
+    "checkpoint_sha256": "21dd590f3ccdc646f0d53120778b296013b096a035a2718c9cb0d511bff0f1e0",
+    "input": "L2-normalized HF CLIP ViT-L/14 image embedding, float32; predictor in eval mode"
+  },
+  "limitations": "Predicted aesthetics are not human preference. No semantic failure rate or learned perceptual distance. CLIP text truncates at 77 tokens."
+}

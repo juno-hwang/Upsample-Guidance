@@ -1,0 +1,662 @@
+[
+  {
+    "sampling": {
+      "model": "stabilityai/stable-diffusion-xl-base-1.0",
+      "width": 2048,
+      "height": 2048,
+      "steps": 25,
+      "cfg": 5.0,
+      "scale": 2,
+      "theta": 1.0,
+      "ug_eta": 0.6,
+      "methods": [
+        "native",
+        "no_ug",
+        "ug"
+      ],
+      "revision": "462165984030d82259a11f4367a4eed129e94a7b"
+    },
+    "samples": [
+      {
+        "prompt_id": "evaluation_0000",
+        "id": "evaluation_0000_s0",
+        "seed": 202610060
+      },
+      {
+        "prompt_id": "evaluation_0000",
+        "id": "evaluation_0000_s1",
+        "seed": 202610061
+      },
+      {
+        "prompt_id": "evaluation_0001",
+        "id": "evaluation_0001_s0",
+        "seed": 202610062
+      },
+      {
+        "prompt_id": "evaluation_0001",
+        "id": "evaluation_0001_s1",
+        "seed": 202610063
+      },
+      {
+        "prompt_id": "evaluation_0002",
+        "id": "evaluation_0002_s0",
+        "seed": 202610064
+      },
+      {
+        "prompt_id": "evaluation_0002",
+        "id": "evaluation_0002_s1",
+        "seed": 202610065
+      },
+      {
+        "prompt_id": "evaluation_0003",
+        "id": "evaluation_0003_s0",
+        "seed": 202610066
+      },
+      {
+        "prompt_id": "evaluation_0003",
+        "id": "evaluation_0003_s1",
+        "seed": 202610067
+      },
+      {
+        "prompt_id": "evaluation_0004",
+        "id": "evaluation_0004_s0",
+        "seed": 202610068
+      },
+      {
+        "prompt_id": "evaluation_0004",
+        "id": "evaluation_0004_s1",
+        "seed": 202610069
+      },
+      {
+        "prompt_id": "evaluation_0005",
+        "id": "evaluation_0005_s0",
+        "seed": 202610070
+      },
+      {
+        "prompt_id": "evaluation_0005",
+        "id": "evaluation_0005_s1",
+        "seed": 202610071
+      },
+      {
+        "prompt_id": "evaluation_0006",
+        "id": "evaluation_0006_s0",
+        "seed": 202610072
+      },
+      {
+        "prompt_id": "evaluation_0006",
+        "id": "evaluation_0006_s1",
+        "seed": 202610073
+      },
+      {
+        "prompt_id": "evaluation_0007",
+        "id": "evaluation_0007_s0",
+        "seed": 202610074
+      },
+      {
+        "prompt_id": "evaluation_0007",
+        "id": "evaluation_0007_s1",
+        "seed": 202610075
+      },
+      {
+        "prompt_id": "evaluation_0008",
+        "id": "evaluation_0008_s0",
+        "seed": 202610076
+      },
+      {
+        "prompt_id": "evaluation_0008",
+        "id": "evaluation_0008_s1",
+        "seed": 202610077
+      },
+      {
+        "prompt_id": "evaluation_0009",
+        "id": "evaluation_0009_s0",
+        "seed": 202610078
+      },
+      {
+        "prompt_id": "evaluation_0009",
+        "id": "evaluation_0009_s1",
+        "seed": 202610079
+      },
+      {
+        "prompt_id": "evaluation_0010",
+        "id": "evaluation_0010_s0",
+        "seed": 202610080
+      },
+      {
+        "prompt_id": "evaluation_0010",
+        "id": "evaluation_0010_s1",
+        "seed": 202610081
+      },
+      {
+        "prompt_id": "evaluation_0011",
+        "id": "evaluation_0011_s0",
+        "seed": 202610082
+      },
+      {
+        "prompt_id": "evaluation_0011",
+        "id": "evaluation_0011_s1",
+        "seed": 202610083
+      },
+      {
+        "prompt_id": "evaluation_0012",
+        "id": "evaluation_0012_s0",
+        "seed": 202610084
+      },
+      {
+        "prompt_id": "evaluation_0012",
+        "id": "evaluation_0012_s1",
+        "seed": 202610085
+      },
+      {
+        "prompt_id": "evaluation_0013",
+        "id": "evaluation_0013_s0",
+        "seed": 202610086
+      },
+      {
+        "prompt_id": "evaluation_0013",
+        "id": "evaluation_0013_s1",
+        "seed": 202610087
+      },
+      {
+        "prompt_id": "evaluation_0014",
+        "id": "evaluation_0014_s0",
+        "seed": 202610088
+      },
+      {
+        "prompt_id": "evaluation_0014",
+        "id": "evaluation_0014_s1",
+        "seed": 202610089
+      },
+      {
+        "prompt_id": "evaluation_0015",
+        "id": "evaluation_0015_s0",
+        "seed": 202610090
+      },
+      {
+        "prompt_id": "evaluation_0015",
+        "id": "evaluation_0015_s1",
+        "seed": 202610091
+      },
+      {
+        "prompt_id": "evaluation_0016",
+        "id": "evaluation_0016_s0",
+        "seed": 202610092
+      },
+      {
+        "prompt_id": "evaluation_0016",
+        "id": "evaluation_0016_s1",
+        "seed": 202610093
+      },
+      {
+        "prompt_id": "evaluation_0017",
+        "id": "evaluation_0017_s0",
+        "seed": 202610094
+      },
+      {
+        "prompt_id": "evaluation_0017",
+        "id": "evaluation_0017_s1",
+        "seed": 202610095
+      },
+      {
+        "prompt_id": "evaluation_0018",
+        "id": "evaluation_0018_s0",
+        "seed": 202610096
+      },
+      {
+        "prompt_id": "evaluation_0018",
+        "id": "evaluation_0018_s1",
+        "seed": 202610097
+      },
+      {
+        "prompt_id": "evaluation_0019",
+        "id": "evaluation_0019_s0",
+        "seed": 202610098
+      },
+      {
+        "prompt_id": "evaluation_0019",
+        "id": "evaluation_0019_s1",
+        "seed": 202610099
+      },
+      {
+        "prompt_id": "evaluation_0020",
+        "id": "evaluation_0020_s0",
+        "seed": 202610100
+      },
+      {
+        "prompt_id": "evaluation_0020",
+        "id": "evaluation_0020_s1",
+        "seed": 202610101
+      },
+      {
+        "prompt_id": "evaluation_0021",
+        "id": "evaluation_0021_s0",
+        "seed": 202610102
+      },
+      {
+        "prompt_id": "evaluation_0021",
+        "id": "evaluation_0021_s1",
+        "seed": 202610103
+      },
+      {
+        "prompt_id": "evaluation_0022",
+        "id": "evaluation_0022_s0",
+        "seed": 202610104
+      },
+      {
+        "prompt_id": "evaluation_0022",
+        "id": "evaluation_0022_s1",
+        "seed": 202610105
+      },
+      {
+        "prompt_id": "evaluation_0023",
+        "id": "evaluation_0023_s0",
+        "seed": 202610106
+      },
+      {
+        "prompt_id": "evaluation_0023",
+        "id": "evaluation_0023_s1",
+        "seed": 202610107
+      },
+      {
+        "prompt_id": "evaluation_0024",
+        "id": "evaluation_0024_s0",
+        "seed": 202610108
+      },
+      {
+        "prompt_id": "evaluation_0024",
+        "id": "evaluation_0024_s1",
+        "seed": 202610109
+      },
+      {
+        "prompt_id": "evaluation_0025",
+        "id": "evaluation_0025_s0",
+        "seed": 202610110
+      },
+      {
+        "prompt_id": "evaluation_0025",
+        "id": "evaluation_0025_s1",
+        "seed": 202610111
+      },
+      {
+        "prompt_id": "evaluation_0026",
+        "id": "evaluation_0026_s0",
+        "seed": 202610112
+      },
+      {
+        "prompt_id": "evaluation_0026",
+        "id": "evaluation_0026_s1",
+        "seed": 202610113
+      },
+      {
+        "prompt_id": "evaluation_0027",
+        "id": "evaluation_0027_s0",
+        "seed": 202610114
+      },
+      {
+        "prompt_id": "evaluation_0027",
+        "id": "evaluation_0027_s1",
+        "seed": 202610115
+      },
+      {
+        "prompt_id": "evaluation_0028",
+        "id": "evaluation_0028_s0",
+        "seed": 202610116
+      },
+      {
+        "prompt_id": "evaluation_0028",
+        "id": "evaluation_0028_s1",
+        "seed": 202610117
+      },
+      {
+        "prompt_id": "evaluation_0029",
+        "id": "evaluation_0029_s0",
+        "seed": 202610118
+      },
+      {
+        "prompt_id": "evaluation_0029",
+        "id": "evaluation_0029_s1",
+        "seed": 202610119
+      },
+      {
+        "prompt_id": "evaluation_0030",
+        "id": "evaluation_0030_s0",
+        "seed": 202610120
+      },
+      {
+        "prompt_id": "evaluation_0030",
+        "id": "evaluation_0030_s1",
+        "seed": 202610121
+      },
+      {
+        "prompt_id": "evaluation_0031",
+        "id": "evaluation_0031_s0",
+        "seed": 202610122
+      },
+      {
+        "prompt_id": "evaluation_0031",
+        "id": "evaluation_0031_s1",
+        "seed": 202610123
+      },
+      {
+        "prompt_id": "evaluation_0032",
+        "id": "evaluation_0032_s0",
+        "seed": 202610124
+      },
+      {
+        "prompt_id": "evaluation_0032",
+        "id": "evaluation_0032_s1",
+        "seed": 202610125
+      },
+      {
+        "prompt_id": "evaluation_0033",
+        "id": "evaluation_0033_s0",
+        "seed": 202610126
+      },
+      {
+        "prompt_id": "evaluation_0033",
+        "id": "evaluation_0033_s1",
+        "seed": 202610127
+      },
+      {
+        "prompt_id": "evaluation_0034",
+        "id": "evaluation_0034_s0",
+        "seed": 202610128
+      },
+      {
+        "prompt_id": "evaluation_0034",
+        "id": "evaluation_0034_s1",
+        "seed": 202610129
+      },
+      {
+        "prompt_id": "evaluation_0035",
+        "id": "evaluation_0035_s0",
+        "seed": 202610130
+      },
+      {
+        "prompt_id": "evaluation_0035",
+        "id": "evaluation_0035_s1",
+        "seed": 202610131
+      },
+      {
+        "prompt_id": "evaluation_0036",
+        "id": "evaluation_0036_s0",
+        "seed": 202610132
+      },
+      {
+        "prompt_id": "evaluation_0036",
+        "id": "evaluation_0036_s1",
+        "seed": 202610133
+      },
+      {
+        "prompt_id": "evaluation_0037",
+        "id": "evaluation_0037_s0",
+        "seed": 202610134
+      },
+      {
+        "prompt_id": "evaluation_0037",
+        "id": "evaluation_0037_s1",
+        "seed": 202610135
+      },
+      {
+        "prompt_id": "evaluation_0038",
+        "id": "evaluation_0038_s0",
+        "seed": 202610136
+      },
+      {
+        "prompt_id": "evaluation_0038",
+        "id": "evaluation_0038_s1",
+        "seed": 202610137
+      },
+      {
+        "prompt_id": "evaluation_0039",
+        "id": "evaluation_0039_s0",
+        "seed": 202610138
+      },
+      {
+        "prompt_id": "evaluation_0039",
+        "id": "evaluation_0039_s1",
+        "seed": 202610139
+      },
+      {
+        "prompt_id": "evaluation_0040",
+        "id": "evaluation_0040_s0",
+        "seed": 202610140
+      },
+      {
+        "prompt_id": "evaluation_0040",
+        "id": "evaluation_0040_s1",
+        "seed": 202610141
+      },
+      {
+        "prompt_id": "evaluation_0041",
+        "id": "evaluation_0041_s0",
+        "seed": 202610142
+      },
+      {
+        "prompt_id": "evaluation_0041",
+        "id": "evaluation_0041_s1",
+        "seed": 202610143
+      },
+      {
+        "prompt_id": "evaluation_0042",
+        "id": "evaluation_0042_s0",
+        "seed": 202610144
+      },
+      {
+        "prompt_id": "evaluation_0042",
+        "id": "evaluation_0042_s1",
+        "seed": 202610145
+      },
+      {
+        "prompt_id": "evaluation_0043",
+        "id": "evaluation_0043_s0",
+        "seed": 202610146
+      },
+      {
+        "prompt_id": "evaluation_0043",
+        "id": "evaluation_0043_s1",
+        "seed": 202610147
+      },
+      {
+        "prompt_id": "evaluation_0044",
+        "id": "evaluation_0044_s0",
+        "seed": 202610148
+      },
+      {
+        "prompt_id": "evaluation_0044",
+        "id": "evaluation_0044_s1",
+        "seed": 202610149
+      },
+      {
+        "prompt_id": "evaluation_0045",
+        "id": "evaluation_0045_s0",
+        "seed": 202610150
+      },
+      {
+        "prompt_id": "evaluation_0045",
+        "id": "evaluation_0045_s1",
+        "seed": 202610151
+      },
+      {
+        "prompt_id": "evaluation_0046",
+        "id": "evaluation_0046_s0",
+        "seed": 202610152
+      },
+      {
+        "prompt_id": "evaluation_0046",
+        "id": "evaluation_0046_s1",
+        "seed": 202610153
+      },
+      {
+        "prompt_id": "evaluation_0047",
+        "id": "evaluation_0047_s0",
+        "seed": 202610154
+      },
+      {
+        "prompt_id": "evaluation_0047",
+        "id": "evaluation_0047_s1",
+        "seed": 202610155
+      },
+      {
+        "prompt_id": "evaluation_0048",
+        "id": "evaluation_0048_s0",
+        "seed": 202610156
+      },
+      {
+        "prompt_id": "evaluation_0048",
+        "id": "evaluation_0048_s1",
+        "seed": 202610157
+      },
+      {
+        "prompt_id": "evaluation_0049",
+        "id": "evaluation_0049_s0",
+        "seed": 202610158
+      },
+      {
+        "prompt_id": "evaluation_0049",
+        "id": "evaluation_0049_s1",
+        "seed": 202610159
+      },
+      {
+        "prompt_id": "evaluation_0050",
+        "id": "evaluation_0050_s0",
+        "seed": 202610160
+      },
+      {
+        "prompt_id": "evaluation_0050",
+        "id": "evaluation_0050_s1",
+        "seed": 202610161
+      },
+      {
+        "prompt_id": "evaluation_0051",
+        "id": "evaluation_0051_s0",
+        "seed": 202610162
+      },
+      {
+        "prompt_id": "evaluation_0051",
+        "id": "evaluation_0051_s1",
+        "seed": 202610163
+      },
+      {
+        "prompt_id": "evaluation_0052",
+        "id": "evaluation_0052_s0",
+        "seed": 202610164
+      },
+      {
+        "prompt_id": "evaluation_0052",
+        "id": "evaluation_0052_s1",
+        "seed": 202610165
+      },
+      {
+        "prompt_id": "evaluation_0053",
+        "id": "evaluation_0053_s0",
+        "seed": 202610166
+      },
+      {
+        "prompt_id": "evaluation_0053",
+        "id": "evaluation_0053_s1",
+        "seed": 202610167
+      },
+      {
+        "prompt_id": "evaluation_0054",
+        "id": "evaluation_0054_s0",
+        "seed": 202610168
+      },
+      {
+        "prompt_id": "evaluation_0054",
+        "id": "evaluation_0054_s1",
+        "seed": 202610169
+      },
+      {
+        "prompt_id": "evaluation_0055",
+        "id": "evaluation_0055_s0",
+        "seed": 202610170
+      },
+      {
+        "prompt_id": "evaluation_0055",
+        "id": "evaluation_0055_s1",
+        "seed": 202610171
+      },
+      {
+        "prompt_id": "evaluation_0056",
+        "id": "evaluation_0056_s0",
+        "seed": 202610172
+      },
+      {
+        "prompt_id": "evaluation_0056",
+        "id": "evaluation_0056_s1",
+        "seed": 202610173
+      },
+      {
+        "prompt_id": "evaluation_0057",
+        "id": "evaluation_0057_s0",
+        "seed": 202610174
+      },
+      {
+        "prompt_id": "evaluation_0057",
+        "id": "evaluation_0057_s1",
+        "seed": 202610175
+      },
+      {
+        "prompt_id": "evaluation_0058",
+        "id": "evaluation_0058_s0",
+        "seed": 202610176
+      },
+      {
+        "prompt_id": "evaluation_0058",
+        "id": "evaluation_0058_s1",
+        "seed": 202610177
+      },
+      {
+        "prompt_id": "evaluation_0059",
+        "id": "evaluation_0059_s0",
+        "seed": 202610178
+      },
+      {
+        "prompt_id": "evaluation_0059",
+        "id": "evaluation_0059_s1",
+        "seed": 202610179
+      },
+      {
+        "prompt_id": "evaluation_0060",
+        "id": "evaluation_0060_s0",
+        "seed": 202610180
+      },
+      {
+        "prompt_id": "evaluation_0060",
+        "id": "evaluation_0060_s1",
+        "seed": 202610181
+      },
+      {
+        "prompt_id": "evaluation_0061",
+        "id": "evaluation_0061_s0",
+        "seed": 202610182
+      },
+      {
+        "prompt_id": "evaluation_0061",
+        "id": "evaluation_0061_s1",
+        "seed": 202610183
+      },
+      {
+        "prompt_id": "evaluation_0062",
+        "id": "evaluation_0062_s0",
+        "seed": 202610184
+      },
+      {
+        "prompt_id": "evaluation_0062",
+        "id": "evaluation_0062_s1",
+        "seed": 202610185
+      },
+      {
+        "prompt_id": "evaluation_0063",
+        "id": "evaluation_0063_s0",
+        "seed": 202610186
+      },
+      {
+        "prompt_id": "evaluation_0063",
+        "id": "evaluation_0063_s1",
+        "seed": 202610187
+      }
+    ]
+  }
+]

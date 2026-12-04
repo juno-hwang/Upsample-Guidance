@@ -1,0 +1,67 @@
+[
+  {
+    "sampling": {
+      "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "width": 1024,
+      "height": 1024,
+      "steps": 30,
+      "cfg": 7.5,
+      "scale": 2,
+      "theta": 1.0,
+      "ug_eta": 0.6,
+      "view_batch_size": 4,
+      "methods": [
+        "native",
+        "native_realesrgan_x2",
+        "hires_lanczos",
+        "hidiffusion",
+        "no_ug",
+        "multidiffusion",
+        "ug_default",
+        "ug_selected"
+      ],
+      "ug_eta_by_method": {
+        "ug_default": 0.6,
+        "ug_selected": 0.3
+      }
+    },
+    "samples": [
+      {
+        "prompt_id": "tuning_0003",
+        "id": "runtime_warmup",
+        "seed": 202610066
+      },
+      {
+        "prompt_id": "tuning_0000",
+        "id": "runtime_tuning_0000_s0",
+        "seed": 202610060
+      },
+      {
+        "prompt_id": "tuning_0000",
+        "id": "runtime_tuning_0000_s1",
+        "seed": 202610061
+      },
+      {
+        "prompt_id": "tuning_0001",
+        "id": "runtime_tuning_0001_s0",
+        "seed": 202610062
+      },
+      {
+        "prompt_id": "tuning_0001",
+        "id": "runtime_tuning_0001_s1",
+        "seed": 202610063
+      },
+      {
+        "prompt_id": "tuning_0002",
+        "id": "runtime_tuning_0002_s0",
+        "seed": 202610064
+      },
+      {
+        "prompt_id": "tuning_0002",
+        "id": "runtime_tuning_0002_s1",
+        "seed": 202610065
+      }
+    ]
+  }
+]
