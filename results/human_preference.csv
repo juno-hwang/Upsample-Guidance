@@ -1,7 +1,7 @@
 table,method,selections
-2,Lanczos,94
-2,CodeFormer,289
-2,UG,481
+1,Lanczos,94
+1,CodeFormer,289
+1,UG,481
 A5,No-UG,46
 A5,MultiDiffusion,124
 A5,HiRes.Fix,439

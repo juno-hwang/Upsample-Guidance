@@ -32,11 +32,11 @@ The EDM2 command uses 32 steps for this example. For CelebA-HQ FID use 30,000 im
 
 ## DeCo FID (Fig. 11)
 
-Generate 50 samples for each of 1,000 ImageNet classes, with seeds 0 through 49,999. The epoch-320 and epoch-800 sweeps each use seven strengths from 0.9 to 1.5. The native 512² reference model is the epoch-340 checkpoint. The following commands cover the epoch-320 sweep and baselines. Repeat with `--ckpt-256-epoch 800` and a separate output directory for the epoch-800 sweep.
+Generate 50 samples for each of 1,000 ImageNet classes, with seeds 0 through 49,999. The epoch-320 and epoch-800 sweeps each use seven strengths from 0.9 to 1.5. The native 512² reference model is the epoch-340 checkpoint. The following commands cover the epoch-320 sweep and baselines. For the epoch-800 sweep, use `--ckpt-256-epoch 800` and separate output directories. Both sweeps used batch size 8 for UG and Lanczos. The native 512² run used batch size 8 for `native320` and batch size 2 for `native800`.
 
 ```bash
 python examples/deco_fid_sample.py --ckpt-256-epoch 320 --samples-per-class 50 --batch-size 8 --no-native512 --outdir outputs/epoch320
-python examples/deco_fid_sample.py --ckpt-256-epoch 320 --samples-per-class 50 --batch-size 2 --no-ug --no-lanczos --outdir outputs/native320
+python examples/deco_fid_sample.py --ckpt-256-epoch 320 --samples-per-class 50 --batch-size 8 --no-ug --no-lanczos --outdir outputs/native320
 python examples/edm2/calculate_metrics.py calc --metrics=fid --images=examples/outputs/epoch320/ug_scale_1p20 --ref=https://nvlabs-fi-cdn.nvidia.com/edm2/dataset-refs/img512.pkl
 ```
 
